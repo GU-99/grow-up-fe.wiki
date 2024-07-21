@@ -7,7 +7,10 @@
 
 ## 📦 설계
 
-## 📖 기술 공유
+## 📖 공유
+* [react-beautiful-dnd]()
+* [react-big-calendar]()
+* [테스트 코드 작성 요령]()
 
 ## 📝 회의록
 
