@@ -8,6 +8,7 @@
 ## 📦 설계
 
 ## 📖 공유
+* [FE 컴포넌트 패턴]()
 * [react-beautiful-dnd]()
 * [react-big-calendar]()
 * [테스트 코드 작성 요령]()
